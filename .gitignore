@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.db
+.env
+README_AND_UPWORK_KIT.md
